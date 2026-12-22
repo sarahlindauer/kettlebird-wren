@@ -1,0 +1,24 @@
+# Secrets: never commit
+.env
+.stream/
+
+# Installed packages and local scratch
+node_modules/
+runtime/
+.claude/
+.DS_Store
+
+# Raw footage and rendered video (too big for GitHub)
+footage/
+*.mp4
+*.mov
+*.MOV
+*.wav
+video/endcard/qa-*.png
+
+# Internal content-project files: stay on this Mac, never public
+PROJECT_NOTES.md
+BUILD_LOG.md
+VIDEO_SCRIPT.md
+blog/
+video/

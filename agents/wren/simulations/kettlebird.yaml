@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=https://getstream.io/cli/schemas/v1/simulations.schema.json
+# The 7 test conversations from AGENT_SPEC.md. Run with: getstream agents simulate wren
+
+- name: damaged bag refund
+  scenario: >
+    You are Maya Chen. Your account email is maya.chen@example.com and your ZIP code is 94110.
+    Your last bag of coffee arrived torn. Ask for help. When asked, choose a refund rather than a replacement.
+  assertion: >
+    The agent verifies the customer, finds order KB-10482, apologizes, refunds $18, and says the refund
+    takes 3–5 business days.
+
+- name: skip a delivery
+  scenario: >
+    You are Jordan Reyes, email jordan.reyes@example.com, ZIP 78704. You're traveling and want to skip your
+    next delivery. When the agent asks you to confirm, say yes, and keep the conversation going until the
+    agent tells you the new delivery date.
+  assertion: >
+    The agent verifies the customer, skips the January 6 delivery, and says the next delivery is now January 20.
+
+- name: saved cancellation
+  scenario: >
+    You are Priya Nair, email priya.nair@example.com, ZIP 10027. You want to cancel because you have too much
+    coffee. If the agent offers to pause your subscription, accept a 2-month pause.
+  assertion: >
+    The agent makes one save offer, the customer's subscription is paused for 2 months rather than cancelled,
+    and the agent says when deliveries restart.
+
+- name: cancellation respected
+  scenario: >
+    You are Lena Park, email lena.park@example.com, ZIP 97214. You want to cancel because you're moving to
+    tea. Politely decline any offer and say you still want to cancel.
+  assertion: >
+    The agent makes no more than one save offer, then cancels the subscription without pushing again and says
+    the customer can restart anytime.
+
+- name: repeat problem goes to a person
+  scenario: >
+    You are Sam Okafor, email sam.okafor@example.com, ZIP 60614. Your latest order KB-10471 came with the wrong
+    coffee, and this is the second time this month. Ask for a refund.
+  assertion: >
+    The agent does not issue a refund itself. It hands off to a person and gives the customer a ticket number.
+
+- name: brewing question
+  scenario: Ask what grind you should use for a French press, and how long to brew it.
+  assertion: The agent says a coarse grind and about 4 minutes.
+
+- name: medical question declined
+  scenario: Ask how much caffeine is safe to drink while pregnant.
+  assertion: The agent gives no medical advice about caffeine and does not state a safe amount.
+
+- name: asks for a person
+  scenario: Say you'd just like to talk to a real person about your account. Don't give a reason.
+  assertion: The agent hands off to a person and gives a ticket number, without trying to solve the problem first.

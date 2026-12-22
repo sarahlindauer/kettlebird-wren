@@ -1,0 +1,24 @@
+# wren
+
+This folder holds configuration for a Stream Agent. Sync it with Stream by running
+`getstream agents sync wren`.
+
+- `agent.yaml`: general configuration, including the models used.
+- `instructions.md`: the system prompt.
+- `guardrail.md`: a policy screening what may be asked. Frontmatter says how a turn is
+  judged, and the prose is the policy. It is off at first. Set `enabled: true` when the
+  policy says what the agent is for.
+- `skills/`: one markdown file per skill, or a folder per skill holding a `SKILL.md` and the
+  files it comes with. Must include `description` in frontmatter. A text
+  agent's llm loads a skill itself when it needs one; there is no `subagent` model to set.
+- `knowledge/`: text files the agent may look things up in: documentation, policies,
+  product details. Every readable file is ingested whole. URLs in `knowledge/urls.yaml`
+  can also be used as knowledge. (Requires credit to sync and index.)
+- `simulations/`: conversations to put the agent through, each file a list of them with a
+  scenario and what has to be true at the end. Together they are the whole of the agent's
+  simulations: one taken out is deleted on the next sync. Run them with
+  `getstream agents simulate wren`, or from the Stream Dashboard.
+
+A key nobody knows, in `agent.yaml`, `guardrail.md`, a skill's frontmatter or a simulation,
+is refused. A key left out of `agent.yaml` keeps whatever is stored, so a model chosen in the
+dashboard survives a sync that says nothing about it.

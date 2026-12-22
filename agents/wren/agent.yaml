@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=https://getstream.io/cli/schemas/v1/agent.schema.json
+# Wren: Kettlebird Coffee's customer support agent.
+# Sync it by running: getstream agents sync wren
+
+name: wren
+description: Kettlebird Coffee's support agent. Answers from the help center, manages subscriptions, issues small refunds and hands off to a person when it should.
+
+# voice: Wren can join a call as well as chat in writing.
+mode: voice
+
+# The smarter model, because Wren takes real actions on customer accounts.
+llm: llm-smart
+
+# On a call: hears the customer and speaks back, in any language, quickest to the first word.
+sts: multilingual-low-latency
+# On a call, skills (refunds, cancellations...) run on the smarter model.
+subagent: llm-smart
+
+# Kettlebird's own systems, provided by tools/worker.ts.
+tools:
+  - name: customers
+    loading: full
+    tools:
+      - verify_customer
+      - lookup_orders
+      - get_subscription
+  - name: account_changes
+    loading: full
+    tools:
+      - update_subscription
+      - issue_refund
+      - send_replacement
+      - cancel_subscription
+  - name: people
+    loading: full
+    tools:
+      - handoff_to_human
+
+tags:
+  project: kettlebird-demo

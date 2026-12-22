@@ -1,0 +1,80 @@
+{
+  "_note": "Fictional test data for the Kettlebird Coffee demo. Not real people.",
+  "customers": [
+    {
+      "customer_id": "C-2001",
+      "name": "Maya Chen",
+      "email": "maya.chen@example.com",
+      "zip": "94110",
+      "subscription": {
+        "status": "active",
+        "plan": "Single bag",
+        "coffee": "Hollow Creek",
+        "frequency_weeks": 2,
+        "price": 18.0,
+        "next_delivery": "2027-01-04"
+      },
+      "issues_last_90_days": 0
+    },
+    {
+      "customer_id": "C-2002",
+      "name": "Jordan Reyes",
+      "email": "jordan.reyes@example.com",
+      "zip": "78704",
+      "subscription": {
+        "status": "active",
+        "plan": "Roaster's Choice",
+        "coffee": "Roaster's Choice",
+        "frequency_weeks": 2,
+        "price": 20.0,
+        "next_delivery": "2027-01-06"
+      },
+      "issues_last_90_days": 0
+    },
+    {
+      "customer_id": "C-2003",
+      "name": "Priya Nair",
+      "email": "priya.nair@example.com",
+      "zip": "10027",
+      "subscription": {
+        "status": "active",
+        "plan": "Double bag",
+        "coffee": "Morning Wren + Night Owl Decaf",
+        "frequency_weeks": 2,
+        "price": 32.0,
+        "next_delivery": "2027-01-05"
+      },
+      "issues_last_90_days": 0
+    },
+    {
+      "customer_id": "C-2004",
+      "name": "Sam Okafor",
+      "email": "sam.okafor@example.com",
+      "zip": "60614",
+      "subscription": {
+        "status": "active",
+        "plan": "Double bag",
+        "coffee": "Ember Ridge x2",
+        "frequency_weeks": 2,
+        "price": 32.0,
+        "next_delivery": "2027-01-07"
+      },
+      "issues_last_90_days": 2
+    },
+    {
+      "customer_id": "C-2005",
+      "name": "Lena Park",
+      "email": "lena.park@example.com",
+      "zip": "97214",
+      "subscription": {
+        "status": "active",
+        "plan": "Single bag",
+        "coffee": "Ember Ridge",
+        "frequency_weeks": 4,
+        "price": 18.0,
+        "next_delivery": "2027-01-08"
+      },
+      "issues_last_90_days": 0
+    }
+  ]
+}

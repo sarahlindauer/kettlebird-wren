@@ -1,0 +1,34 @@
+{
+  "name": "kettlebird-wren",
+  "version": "1.0.0",
+  "description": "Content project: a non-developer builds a Sierra-style AI support agent with Stream Agents, documents it, and turns it into a blog post, a 2–3 minute video and social clips.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "worker": "tsx --env-file=.env tools/worker.ts",
+    "web": "vite",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "private": "true",
+  "dependencies": {
+    "@stream-io/stream-agents": "^0.9.7",
+    "@stream-io/stream-agents-react": "^0.9.5",
+    "@stream-io/video-client": "^1.69.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  }
+}

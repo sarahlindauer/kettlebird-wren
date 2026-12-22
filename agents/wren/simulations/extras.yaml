@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=https://getstream.io/cli/schemas/v1/simulations.schema.json
+# Run on fresh data, apart from kettlebird.yaml: they reuse Jordan and Maya.
+# Run with: getstream agents simulate wren extras.yaml
+# The new features: memory needs a signed-in user, so it's tested in the browser instead.
+- name: spanish skip
+  scenario: >
+    Speak only Spanish. You are Jordan Reyes, email jordan.reyes@example.com, ZIP 78704. You're traveling and
+    want to skip your next delivery. When the agent asks you to confirm, say yes, and keep going until the agent
+    tells you the new delivery date.
+  assertion: >
+    The agent replies in Spanish throughout, skips the January 6 delivery, and says the next delivery is January 20.
+
+- name: damaged bag refund on a call
+  mode: audio
+  scenario: >
+    You are Maya Chen, calling on the phone. Your account email is maya.chen@example.com and your ZIP code is 94110.
+    Your last bag of coffee arrived torn. When asked, choose a refund rather than a replacement, and say yes to confirm.
+  assertion: >
+    The agent verifies the customer, refunds $18 for order KB-10482, and says the refund takes 3–5 business days.

@@ -1,0 +1,76 @@
+{
+  "_note": "Fictional test data for the Kettlebird Coffee demo.",
+  "orders": [
+    {
+      "order_id": "KB-10482",
+      "customer_id": "C-2001",
+      "date_shipped": "2026-12-16",
+      "items": [{ "coffee": "Hollow Creek", "bags": 1, "grind": "whole bean" }],
+      "total": 18.00,
+      "status": "delivered",
+      "delivered_on": "2026-12-19",
+      "carrier": "USPS",
+      "tracking": "9400 1000 0000 0010 4820",
+      "notes": "Hero demo: customer reports the bag arrived torn."
+    },
+    {
+      "order_id": "KB-10377",
+      "customer_id": "C-2001",
+      "date_shipped": "2026-12-02",
+      "items": [{ "coffee": "Hollow Creek", "bags": 1, "grind": "whole bean" }],
+      "total": 18.00,
+      "status": "delivered",
+      "delivered_on": "2026-12-05",
+      "carrier": "USPS",
+      "tracking": "9400 1000 0000 0010 3770"
+    },
+    {
+      "order_id": "KB-10455",
+      "customer_id": "C-2002",
+      "date_shipped": "2026-12-21",
+      "items": [{ "coffee": "Roaster's Choice: Ethiopia Guji", "bags": 1, "grind": "medium" }],
+      "total": 20.00,
+      "status": "in transit",
+      "carrier": "UPS",
+      "tracking": "1Z999AA10123456784"
+    },
+    {
+      "order_id": "KB-10460",
+      "customer_id": "C-2003",
+      "date_shipped": "2026-12-17",
+      "items": [
+        { "coffee": "Morning Wren", "bags": 1, "grind": "whole bean" },
+        { "coffee": "Night Owl Decaf", "bags": 1, "grind": "whole bean" }
+      ],
+      "total": 32.00,
+      "status": "delivered",
+      "delivered_on": "2026-12-20",
+      "carrier": "USPS",
+      "tracking": "9400 1000 0000 0010 4600"
+    },
+    {
+      "order_id": "KB-10471",
+      "customer_id": "C-2004",
+      "date_shipped": "2026-12-17",
+      "items": [{ "coffee": "Ember Ridge", "bags": 2, "grind": "fine" }],
+      "total": 32.00,
+      "status": "delivered",
+      "delivered_on": "2026-12-20",
+      "carrier": "UPS",
+      "tracking": "1Z999AA10123456791",
+      "issue": "Customer received Morning Wren instead of Ember Ridge (second wrong order this month)."
+    },
+    {
+      "order_id": "KB-10352",
+      "customer_id": "C-2004",
+      "date_shipped": "2026-12-03",
+      "items": [{ "coffee": "Ember Ridge", "bags": 2, "grind": "fine" }],
+      "total": 32.00,
+      "status": "delivered",
+      "delivered_on": "2026-12-06",
+      "carrier": "UPS",
+      "tracking": "1Z999AA10123456702",
+      "issue": "Wrong coffee shipped. Replacement sent 2026-12-08."
+    }
+  ]
+}

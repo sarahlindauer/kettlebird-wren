@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=https://getstream.io/cli/schemas/v1/urls.schema.json
+# Pages the knowledge base is kept filled from, as urls, or as mappings with a url key.
+# Empty for now.
+#
+# - https://example.com/pricing
+# - url: https://example.com/plans
+#   title: Plans
+#   description: What each plan includes.
+#   refresh_hours: 24
